@@ -44,7 +44,8 @@
                             <div class="col-xxl-5 col-xl-5 col-lg-5 col-md-6 col-sm-12 col-12">
                                 <div class="right-block">
                                     <div class="image-block">
-                                        <img src="{{ asset('assets/images/about.jpg') }}" alt="About" class="img-resposive">
+                                        <img src="{{ asset('assets/images/about.jpg') }}" alt="About"
+                                            class="img-resposive">
                                     </div>
                                 </div>
                             </div>
@@ -52,5 +53,11 @@
                     </div>
                 </div>
             </div>
+    </section>
+    <section class="servicesec">
+        <div class="container">
+            <div class="row">
+            </div>
+        </div>
     </section>
 @endsection
